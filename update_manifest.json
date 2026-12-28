@@ -1,10 +1,10 @@
 {
-  "version": "0.47.1",
-  "url": "https://github.com/x1397-sudo/MoM-ArtStudio-updates/raw/refs/heads/main/MoM-ArtStudio_v0.47.1_windows_x64_update.zip",
-  "sha256": "8d8a7b14c6781f3a24f52d7736e515fb01165d619128f139928b8679857474da",
-  "size": 971165,
-  "notes": "MoM 画室 v0.47.1：新增 SDXL / Flux / Qwen-Image 三个模型模板；更新只替换程序文件，不覆盖你的配置与作品。",
-  "installer_sha256": "cb3ca2eaa4db67c19068a2b719cc1e8eca2d65ee523605558ca48c7c613b0b5c",
-  "installer_size": 55974764,
+  "version": "0.47.2",
+  "url": "https://raw.githubusercontent.com/x1397-sudo/MoM-ArtStudio-updates/main/MoM-ArtStudio_v0.47.2_windows_x64_update.zip",
+  "sha256": "2a9452be3344c82a54079285b48e3c8f1e304b83189429a704a1c755c0401aae",
+  "size": 971974,
+  "notes": "MoM 画室 v0.47.2：新增 SDXL / Flux / Qwen-Image 三个模型模板；更新只替换程序文件，不覆盖你的配置与作品。",
+  "installer_sha256": "5afa350b2c1d7b06073d6ee18d86ebb6ea3734eb61bc4fe2ba73213a7aba1279",
+  "installer_size": 55975887,
   "min_version": ""
 }

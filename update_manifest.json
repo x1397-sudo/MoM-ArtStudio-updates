@@ -1,10 +1,10 @@
 {
-  "version": "0.47.4",
-  "url": "https://raw.githubusercontent.com/x1397-sudo/MoM-ArtStudio-updates/main/MoM-ArtStudio_v0.47.4_windows_x64_update.zip",
-  "sha256": "79ad6bd3aad157d071ed76d0c52b9cf6850df326da803173fbf2b1afc7f0e2ef",
-  "size": 974066,
-  "notes": "MoM 画室 0.47.4：修复二采/精修的 MOSS 模型节点冲突、Del 删除确认框被灯箱遮挡等问题；更新只替换程序文件，不覆盖你的配置与作品。",
-  "installer_sha256": "e17124759c143dd6bb115e8b628dac76a1dd70d22d68cdbb482596c716d5017f",
-  "installer_size": 55978390,
+  "version": "0.48.3",
+  "url": "https://raw.githubusercontent.com/x1397-sudo/MoM-ArtStudio-updates/main/MoM-ArtStudio_v0.48.3_windows_x64_update.zip",
+  "sha256": "8562fae8451832cbb6bb722b7b4809834e4d5e6a2868d1703704eb716985bfe7",
+  "size": 1016873,
+  "notes": "MoM 画室 0.48.3：新增 3D 骨架控图（Anima LLLite / MOSS 控图 LoRA）、MOSS 提示词规范（中文正文 + 英文控制 tag）。更新只替换程序文件，不覆盖你的配置与作品。",
+  "installer_sha256": "e94e26a4de2db741e2d0912f2106699800975ab78692fc35f6dc7f57c539698e",
+  "installer_size": 56023797,
   "min_version": ""
 }

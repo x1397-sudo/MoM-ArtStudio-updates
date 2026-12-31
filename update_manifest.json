@@ -1,10 +1,10 @@
 {
-  "version": "0.48.3",
-  "url": "https://raw.githubusercontent.com/x1397-sudo/MoM-ArtStudio-updates/main/MoM-ArtStudio_v0.48.3_windows_x64_update.zip",
-  "sha256": "8562fae8451832cbb6bb722b7b4809834e4d5e6a2868d1703704eb716985bfe7",
-  "size": 1016873,
-  "notes": "MoM 画室 0.48.3：新增 3D 骨架控图（Anima LLLite / MOSS 控图 LoRA）、MOSS 提示词规范（中文正文 + 英文控制 tag）。更新只替换程序文件，不覆盖你的配置与作品。",
-  "installer_sha256": "e94e26a4de2db741e2d0912f2106699800975ab78692fc35f6dc7f57c539698e",
-  "installer_size": 56023797,
+  "version": "0.49.0",
+  "url": "https://raw.githubusercontent.com/x1397-sudo/MoM-ArtStudio-updates/main/MoM-ArtStudio_v0.49.0_windows_x64_update.zip",
+  "sha256": "62d6f17212f14b80db4a8f13adc769be3505c80cbb5e6a30e21d4a7c3eb6b000",
+  "size": 1033363,
+  "notes": "MoM 画室 0.49.0：LoRA 四分类（人物/画风/光影/服装）；界面缩放并让所有次级页面跟随；LoRA 拖拽把手移到缩略图上；已选列表高度跟随弹窗、超出滚轮滚动不分页；3D 骨架控图应用后自动清理旧动作/镜头提示词。更新只替换程序文件，不覆盖你的配置与作品。",
+  "installer_sha256": "92641e4a29981576ff274b1da2b2a4fbf89474befe7baffdb09d28e7612111eb",
+  "installer_size": 56053262,
   "min_version": ""
 }

@@ -1,10 +1,10 @@
 {
-  "version": "0.49.0",
-  "url": "https://raw.githubusercontent.com/x1397-sudo/MoM-ArtStudio-updates/main/MoM-ArtStudio_v0.49.0_windows_x64_update.zip",
-  "sha256": "62d6f17212f14b80db4a8f13adc769be3505c80cbb5e6a30e21d4a7c3eb6b000",
-  "size": 1033363,
-  "notes": "MoM 画室 0.49.0：LoRA 四分类（人物/画风/光影/服装）；界面缩放并让所有次级页面跟随；LoRA 拖拽把手移到缩略图上；已选列表高度跟随弹窗、超出滚轮滚动不分页；3D 骨架控图应用后自动清理旧动作/镜头提示词。更新只替换程序文件，不覆盖你的配置与作品。",
-  "installer_sha256": "92641e4a29981576ff274b1da2b2a4fbf89474befe7baffdb09d28e7612111eb",
-  "installer_size": 56053262,
+  "version": "0.51.0",
+  "url": "https://raw.githubusercontent.com/x1397-sudo/MoM-ArtStudio-updates/main/MoM-ArtStudio_v0.51.0_windows_x64_update.zip",
+  "sha256": "8cd33801391257e3b9a31e6c79535249eb8981132b0cd8185beb278e05badb9b",
+  "size": 1081246,
+  "notes": "MoM 画室 0.51.0：新增固定模型下载中心 —— 自动检测各底模 / 超分 / 3D 骨骼控图 / 局部修改 LoRA / 本地 AI / WD14 是否缺失，缺失项可一键下载或手动定位。更新只替换程序文件，不覆盖你的配置与作品。",
+  "installer_sha256": "5dc4764dcf7a5c448c484806cb7b52530624c69b79af882695e41f7f800eb45d",
+  "installer_size": 56118328,
   "min_version": ""
 }
